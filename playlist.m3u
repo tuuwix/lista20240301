@@ -241,8 +241,6 @@ http://cdd11.com/live/7125938483/5158/295990.ts
 http://cdd11.com/live/7125938483/5158/388542.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/AYG" tvg-id="cancao.nova.br",Canção Nova [SD]
 http://cdd11.com/live/7125938483/5158/552.ts
-#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/UAD1" tvg-id="",Fonte TV [HD]
-http://cdd11.com/live/7125938483/5158/401947.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/QCY2" tvg-id="",IGREJA CRISTA MARANATA [FHD]
 http://cdd11.com/live/7125938483/5158/333100.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/QCV6" tvg-id="tv.mundial.br",IGREJA MUNDIAL [FHD]
@@ -1135,13 +1133,13 @@ http://cdd11.com/live/7125938483/5158/7.ts
 http://cdd11.com/live/7125938483/5158/358317.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/RNW3" tvg-id="",Canal Kids [HD]
 http://cdd11.com/live/7125938483/5158/357595.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJP" tvg-id="São.Paulo/SP..Cartoon.Network.HD.br",CARTOON NETWORK [FHD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJP" tvg-id="cartoon.network.brazil.br",CARTOON NETWORK [FHD]
 http://cdd11.com/live/7125938483/5158/126.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WHT" tvg-id="São.Paulo/SP..Cartoon.Network.HD.br",CARTOON NETWORK [FHD][H265]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WHT" tvg-id="cartoon.network.brazil.br",CARTOON NETWORK [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30268.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKC" tvg-id="São.Paulo/SP..Cartoon.Network.HD.br",CARTOON NETWORK [HD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKC" tvg-id="cartoon.network.brazil.br",CARTOON NETWORK [HD]
 http://cdd11.com/live/7125938483/5158/139.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKM" tvg-id="São.Paulo/SP..Cartoon.Network.HD.br",CARTOON NETWORK [SD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKM" tvg-id="cartoon.network.brazil.br",CARTOON NETWORK [SD]
 http://cdd11.com/live/7125938483/5158/151.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJO" tvg-id="cartoonito.br",CARTOONITO [FHD]
 http://cdd11.com/live/7125938483/5158/125.ts
@@ -1151,23 +1149,23 @@ http://cdd11.com/live/7125938483/5158/30267.ts
 http://cdd11.com/live/7125938483/5158/138.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKL" tvg-id="cartoonito.br",CARTOONITO [SD]
 http://cdd11.com/live/7125938483/5158/150.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJQ" tvg-id="São.Paulo/SP..Discovery.Kids.HD.³.br",DISCOVERY KIDS [FHD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJQ" tvg-id="discovery.kids.br",DISCOVERY KIDS [FHD]
 http://cdd11.com/live/7125938483/5158/127.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WHU" tvg-id="São.Paulo/SP..Discovery.Kids.HD.³.br",Discovery Kids [FHD][H265]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WHU" tvg-id="discovery.kids.br",Discovery Kids [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30269.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKD" tvg-id="São.Paulo/SP..Discovery.Kids.HD.³.br",DISCOVERY KIDS [HD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKD" tvg-id="discovery.kids.br",DISCOVERY KIDS [HD]
 http://cdd11.com/live/7125938483/5158/140.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKN" tvg-id="São.Paulo/SP..Discovery.Kids.HD.³.br",DISCOVERY KIDS [SD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKN" tvg-id="discovery.kids.br",DISCOVERY KIDS [SD]
 http://cdd11.com/live/7125938483/5158/152.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="" tvg-id="dreamworks.br",DreamWorks [FHD]
 http://cdd11.com/live/7125938483/5158/424838.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WJI" tvg-id="São.Paulo/SP..ZooMoo.HD.br",DumDum [FHD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WJI" tvg-id="dumdum.br",DumDum [FHD]
 http://cdd11.com/live/7125938483/5158/108988.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WJI" tvg-id="São.Paulo/SP..ZooMoo.HD.br",DumDum [FHD][H265]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WJI" tvg-id="dumdum.br",DumDum [FHD][H265]
 http://cdd11.com/live/7125938483/5158/330656.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WJH" tvg-id="São.Paulo/SP..ZooMoo.HD.br",DumDum [HD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WJH" tvg-id="dumdum.br",DumDum [HD]
 http://cdd11.com/live/7125938483/5158/108987.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WIW" tvg-id="São.Paulo/SP..ZooMoo.HD.br",DumDum [SD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WIW" tvg-id="dumdum.br",DumDum [SD]
 http://cdd11.com/live/7125938483/5158/163.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJZ" tvg-id="São.Paulo/SP..Gloob.HD.³.br",GLOOB [FHD]
 http://cdd11.com/live/7125938483/5158/136.ts
@@ -1177,13 +1175,13 @@ http://cdd11.com/live/7125938483/5158/30266.ts
 http://cdd11.com/live/7125938483/5158/142.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKR" tvg-id="São.Paulo/SP..Gloob.HD.³.br",GLOOB [SD]
 http://cdd11.com/live/7125938483/5158/156.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJR" tvg-id="São.Paulo/SP..Gloobinho.HD.br",GLOOBINHO [FHD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJR" tvg-id="gloobinho.br",GLOOBINHO [FHD]
 http://cdd11.com/live/7125938483/5158/128.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WJD" tvg-id="São.Paulo/SP..Gloobinho.HD.br",GLOOBINHO [FHD][H265]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WJD" tvg-id="gloobinho.br",GLOOBINHO [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30274.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/BQO" tvg-id="São.Paulo/SP..Gloobinho.HD.br",GLOOBINHO [HD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/BQO" tvg-id="gloobinho.br",GLOOBINHO [HD]
 http://cdd11.com/live/7125938483/5158/1068.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/BQO" tvg-id="São.Paulo/SP..Gloobinho.HD.br",Gloobinho [SD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/BQO" tvg-id="gloobinho.br",Gloobinho [SD]
 http://cdd11.com/live/7125938483/5158/329270.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/RNW5" tvg-id="box.kids.br",Kids Mais [HD]
 http://cdd11.com/live/7125938483/5158/357597.ts
@@ -1201,13 +1199,13 @@ http://cdd11.com/live/7125938483/5158/48756.ts
 http://cdd11.com/live/7125938483/5158/160.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WJG" tvg-id="",TV GOSPEL CARTOON [HD]
 http://cdd11.com/live/7125938483/5158/69084.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJV" tvg-id="São.Paulo/SP..TV.Rá.Tim.Bum.br",TV RA-TIM-BUM [FHD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AJV" tvg-id="ra.tim.bum.br",TV RA-TIM-BUM [FHD]
 http://cdd11.com/live/7125938483/5158/132.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKJ" tvg-id="São.Paulo/SP..TV.Rá.Tim.Bum.br",TV RA-TIM-BUM [HD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKJ" tvg-id="tv.ra.tim.bum.br",TV RA-TIM-BUM [HD]
 http://cdd11.com/live/7125938483/5158/148.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKW" tvg-id="São.Paulo/SP..TV.Rá.Tim.Bum.br",TV RA-TIM-BUM [SD]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/AKW" tvg-id="tv.ra.tim.bum.br",TV RA-TIM-BUM [SD]
 http://cdd11.com/live/7125938483/5158/161.ts
-#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WIZ" tvg-id="São.Paulo/SP..TV.Rá.Tim.Bum.br",TV-RA-TIM-BUM [FHD][H265]
+#EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/WIZ" tvg-id="tv.ra.tim.bum.br",TV-RA-TIM-BUM [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30265.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/UJO2" tvg-id="zoomoo.br",Zoomoo [FHD]
 http://cdd11.com/live/7125938483/5158/407762.ts
@@ -2487,7 +2485,7 @@ http://cdd11.com/live/7125938483/5158/357679.ts
 http://cdd11.com/live/7125938483/5158/355092.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/QAU6" tvg-id="tv.correio.br",RecordTV Correio PB [HD]
 http://cdd11.com/live/7125938483/5158/330633.ts
-#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/UWG7" tvg-id="",RecordTV Correio PB [SD]
+#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/UWG7" tvg-id="tv.correio.br",RecordTV Correio PB [SD]
 http://cdd11.com/live/7125938483/5158/355093.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/AHE" tvg-id="record.brasilia.br",RECORDTV DF [HD]
 http://cdd11.com/live/7125938483/5158/60.ts
@@ -2513,21 +2511,21 @@ http://cdd11.com/live/7125938483/5158/329732.ts
 http://cdd11.com/live/7125938483/5158/356706.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/RNB3" tvg-id="tv.mundial.br",RecordTV Juina [HD]
 http://cdd11.com/live/7125938483/5158/356707.ts
-#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/VMR7" tvg-id="",RecordTV Leste [FHD]
+#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/VMR7" tvg-id="tv.leste.br",RecordTV Leste [FHD]
 http://cdd11.com/live/7125938483/5158/421428.ts
-#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/VMR8" tvg-id="",RecordTV Leste [HD]
+#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/VMR8" tvg-id="tv.leste.br",RecordTV Leste [HD]
 http://cdd11.com/live/7125938483/5158/421429.ts
-#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/VMR9" tvg-id="",RecordTV Leste [SD]
+#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/VMR9" tvg-id="tv.leste.br",RecordTV Leste [SD]
 http://cdd11.com/live/7125938483/5158/421430.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/QCB6" tvg-id="record.tv.santos.br",RECORDTV LITORAL E VALE [FHD][H265]
 http://cdd11.com/live/7125938483/5158/331646.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/QCB5" tvg-id="record.tv.santos.br",RECORDTV LITORAL E VALE [HD]
 http://cdd11.com/live/7125938483/5158/331645.ts
-#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/RIE5" tvg-id="",RecordTV Litoral Vale do PB [FHD]
+#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/RIE5" tvg-id="sbt.vale.br",RecordTV Litoral Vale do PB [FHD]
 http://cdd11.com/live/7125938483/5158/355095.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/RHL1" tvg-id="tv.paranaiba.hd.record.br",RecordTV Litoral Vale do PB [HD]
 http://cdd11.com/live/7125938483/5158/364743.ts
-#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/RIE6" tvg-id="record.litoral.br",RecordTV Litoral Vale do PB [SD]
+#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/RIE6" tvg-id="sbt.vale.br",RecordTV Litoral Vale do PB [SD]
 http://cdd11.com/live/7125938483/5158/355096.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/UWG4" tvg-id="record.manaus.br",RecordTv Manaus [FHD]
 http://cdd11.com/live/7125938483/5158/355090.ts
@@ -2575,7 +2573,7 @@ http://cdd11.com/live/7125938483/5158/355089.ts
 http://cdd11.com/live/7125938483/5158/356689.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/QCC8" tvg-id="record.tv.rio.preto.br",RECORDTV RIBEIRAO PRETO [HD]
 http://cdd11.com/live/7125938483/5158/331663.ts
-#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/UWG8" tvg-id="",RecordTV Rio Preto [FHD]
+#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/UWG8" tvg-id="record.tv.rio.preto.br",RecordTV Rio Preto [FHD]
 http://cdd11.com/live/7125938483/5158/355097.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/QCD0" tvg-id="record.tv.rio.preto.br",RECORDTV RIO PRETO [HD]
 http://cdd11.com/live/7125938483/5158/331665.ts
@@ -2603,7 +2601,7 @@ http://cdd11.com/live/7125938483/5158/357680.ts
 http://cdd11.com/live/7125938483/5158/358697.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/VBC" tvg-id="tv.atalaia.br",RECORDTV SERGIPE (ATALAIA) [HD]
 http://cdd11.com/live/7125938483/5158/47374.ts
-#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/RIE7" tvg-id="",RecordTV SIC Rondonia [FHD]
+#EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/RIE7" tvg-id="sic.br",RecordTV SIC Rondonia [FHD]
 http://cdd11.com/live/7125938483/5158/355098.ts
 #EXTINF:-1 group-title="Canais | Record" tvg-logo="http://lgfp.one/RNA3" tvg-id="sic.br",RecordTV SIC Rondonia [HD]
 http://cdd11.com/live/7125938483/5158/356697.ts
@@ -2727,7 +2725,7 @@ http://cdd11.com/live/7125938483/5158/333833.ts
 http://cdd11.com/live/7125938483/5158/50875.ts
 #EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="",SBT RJ [HD]
 http://cdd11.com/live/7125938483/5158/50874.ts
-#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/RMZ2" tvg-id="",SBT RJ [SD]
+#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/RMZ2" tvg-id="sbt.rio.br",SBT RJ [SD]
 http://cdd11.com/live/7125938483/5158/329727.ts
 #EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/RMZ2" tvg-id="tv.ponta.negra.hd.sbt.br",SBT RN [HD]
 http://cdd11.com/live/7125938483/5158/347184.ts
@@ -2739,17 +2737,17 @@ http://cdd11.com/live/7125938483/5158/49111.ts
 http://cdd11.com/live/7125938483/5158/333097.ts
 #EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SPW1" tvg-id="sbt.sergipe.br",SBT Sergipe -Tv Aperiper [HD]
 http://cdd11.com/live/7125938483/5158/379588.ts
-#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="São.Paulo/SP..SBT.br",SBT SP [FHD]
+#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="sbt.sao.paulo.br",SBT SP [FHD]
 http://cdd11.com/live/7125938483/5158/46.ts
-#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/RMZ2" tvg-id="São.Paulo/SP..SBT.HD.br",SBT SP [FHD][H265]
+#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/RMZ2" tvg-id="sbt.sao.paulo.br",SBT SP [FHD][H265]
 http://cdd11.com/live/7125938483/5158/330694.ts
-#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="417184",SBT SP [HD]
+#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="sbt.sao.paulo.br",SBT SP [HD]
 http://cdd11.com/live/7125938483/5158/55.ts
-#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="São.Paulo/SP..SBT.HD.br",SBT SP [SD]
+#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="sbt.sao.paulo.br",SBT SP [SD]
 http://cdd11.com/live/7125938483/5158/174142.ts
 #EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/RMZ2" tvg-id="tv.tambau.br",SBT TAMBAU PB [FHD]
 http://cdd11.com/live/7125938483/5158/330634.ts
-#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/RMZ2" tvg-id="",SBT Thathi Vale [FHD]
+#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/RMZ2" tvg-id="sbt.vale.br",SBT Thathi Vale [FHD]
 http://cdd11.com/live/7125938483/5158/421432.ts
 #EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/RMZ2" tvg-id="tv.thathi.br",SBT Thathi Vale [HD]
 http://cdd11.com/live/7125938483/5158/353899.ts
@@ -2779,7 +2777,7 @@ http://cdd11.com/live/7125938483/5158/353896.ts
 http://cdd11.com/live/7125938483/5158/358387.ts
 #EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="sbt.br",SBT [SD]
 http://cdd11.com/live/7125938483/5158/358386.ts
-#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="",SBT BRASILIA [FHD]
+#EXTINF:-1 group-title="Canais | SBT" tvg-logo="http://lgfp.one/SGW6" tvg-id="sbt.brasilia.br",SBT BRASILIA [FHD]
 http://cdd11.com/live/7125938483/5158/439469.ts
 #EXTINF:-1 group-title="Canais | SporTV" tvg-logo="http://lgfp.one/AYH" tvg-id="São.Paulo/SP..SporTV.2.br",SPORTV 2 [FHD]
 http://cdd11.com/live/7125938483/5158/553.ts
@@ -14903,39 +14901,11 @@ http://cdd11.com/live/7125938483/5158/433421.ts
 http://cdd11.com/live/7125938483/5158/433422.ts
 #EXTINF:-1 group-title="Suporte Core" tvg-logo="http://lgfp.one/NWW8" tvg-id="",Core Suporte
 http://cdd11.com/live/7125938483/5158/305474.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ4" tvg-id="",16:00 - Grêmio x Palmeiras [FHD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ4" tvg-id="",15:15 - Al-Hilal x Al-Ain [FHD]
 http://cdd11.com/live/7125938483/5158/312856.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ3" tvg-id="",16:00 - Grêmio x Palmeiras [HD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ3" tvg-id="",15:15 - Al-Hilal x Al-Ain [HD]
 http://cdd11.com/live/7125938483/5158/312855.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ2" tvg-id="",17:00 - Atlético de Madrid x Betis [FHD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ2" tvg-id="",13:00 - Al-Qadsiah x Shamal [FHD]
 http://cdd11.com/live/7125938483/5158/312854.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ1" tvg-id="",17:00 - Atlético de Madrid x Betis [HD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ1" tvg-id="",13:00 - Al-Qadsiah x Shamal [HD]
 http://cdd11.com/live/7125938483/5158/312853.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ0" tvg-id="",16:45 - Milan x Parma [FHD]
-http://cdd11.com/live/7125938483/5158/312852.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI9" tvg-id="",16:45 - Milan x Parma [HD]
-http://cdd11.com/live/7125938483/5158/312851.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI8" tvg-id="",16:45 - Olympique de Marseille x Nice [FHD]
-http://cdd11.com/live/7125938483/5158/312850.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI7" tvg-id="",16:45 - Olympique de Marseille x Nice [HD]
-http://cdd11.com/live/7125938483/5158/312849.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI6" tvg-id="",14:00 - Juventus x Udinese [FHD]
-http://cdd11.com/live/7125938483/5158/312848.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI5" tvg-id="",14:00 - Juventus x Udinese [HD]
-http://cdd11.com/live/7125938483/5158/312847.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI4" tvg-id="",13:30 - Tottenham x Arsenal [FHD]
-http://cdd11.com/live/7125938483/5158/312846.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI3" tvg-id="",13:30 - Tottenham x Arsenal [HD]
-http://cdd11.com/live/7125938483/5158/312845.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI1" tvg-id="",12:15 - Athletic Bilbao x Real Madrid [HD]
-http://cdd11.com/live/7125938483/5158/312843.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI0" tvg-id="",11:00 - Newcastle x Sunderland [FHD]
-http://cdd11.com/live/7125938483/5158/312842.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI2" tvg-id="",12:15 - Athletic Bilbao x Real Madrid [FHD]
-http://cdd11.com/live/7125938483/5158/312844.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH9" tvg-id="",11:00 - Newcastle x Sunderland [HD]
-http://cdd11.com/live/7125938483/5158/312841.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH8" tvg-id="",11:00 - Troyes x Lyon [FHD]
-http://cdd11.com/live/7125938483/5158/312840.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH7" tvg-id="",11:00 - Troyes x Lyon [HD]
-http://cdd11.com/live/7125938483/5158/312839.ts
