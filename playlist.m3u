@@ -1299,12 +1299,6 @@ http://cdd11.com/live/7125938483/5158/246835.ts
 http://cdd11.com/live/7125938483/5158/246834.ts
 #EXTINF:-1 group-title="Canais | GOAT" tvg-logo="http://lgfp.one/ORP2" tvg-id="",Canal Goat [SD]
 http://cdd11.com/live/7125938483/5158/246833.ts
-#EXTINF:-1 group-title="Canais | 4K" tvg-logo="http://lgfp.one/NNR2" tvg-id="São.Paulo/SP..CNN.Brasil.HD.br",CNN Brasil [4K]
-http://cdd11.com/live/7125938483/5158/300461.ts
-#EXTINF:-1 group-title="Canais | 4K" tvg-logo="http://lgfp.one/NNR5" tvg-id="São.Paulo/SP..Discovery.Channel.br",Discovery Channel [4K]
-http://cdd11.com/live/7125938483/5158/300464.ts
-#EXTINF:-1 group-title="Canais | 4K" tvg-logo="http://lgfp.one/NNT0" tvg-id="sportv.br",SporTV [4K]
-http://cdd11.com/live/7125938483/5158/300480.ts
 #EXTINF:-1 group-title="Canais | DAZN" tvg-logo="http://lgfp.one/XQU" tvg-id="",DAZN 01 [FHD]
 http://cdd11.com/live/7125938483/5158/132327.ts
 #EXTINF:-1 group-title="Canais | DAZN" tvg-logo="http://lgfp.one/XQT" tvg-id="",DAZN 01 [HD]
@@ -1335,6 +1329,10 @@ http://cdd11.com/live/7125938483/5158/375008.ts
 http://cdd11.com/live/7125938483/5158/375009.ts
 #EXTINF:-1 group-title="Canais | DAZN" tvg-logo="http://lgfp.one/XQY" tvg-id="",DAZN 9 [HD]
 http://cdd11.com/live/7125938483/5158/375010.ts
+#EXTINF:-1 group-title="Canais | 4K" tvg-logo="http://lgfp.one/NNR5" tvg-id="São.Paulo/SP..Discovery.Channel.br",Discovery Channel [4K]
+http://cdd11.com/live/7125938483/5158/300464.ts
+#EXTINF:-1 group-title="Canais | 4K" tvg-logo="http://lgfp.one/NNT0" tvg-id="sportv.br",SporTV [4K]
+http://cdd11.com/live/7125938483/5158/300480.ts
 #EXTINF:-1 group-title="Canais | Disney Plus" tvg-logo="http://lgfp.one/ORR3" tvg-id="",Disney Plus 1 [FHD]
 http://cdd11.com/live/7125938483/5158/286679.ts
 #EXTINF:-1 group-title="Canais | Disney Plus" tvg-logo="http://lgfp.one/ORR7" tvg-id="",Disney Plus 1 [HD]
@@ -2335,8 +2333,6 @@ http://cdd11.com/live/7125938483/5158/283805.ts
 http://cdd11.com/live/7125938483/5158/300155.ts
 #EXTINF:-1 group-title="Canais | Eventos de Hoje" tvg-logo="http://lgfp.one/NMY1" tvg-id="",Lutas do Dia
 http://cdd11.com/live/7125938483/5158/300154.ts
-#EXTINF:-1 group-title="Canais | Eventos de Hoje" tvg-logo="http://lgfp.one/ART" tvg-id="",GLOBO SP [SSL]
-http://cdd11.com/live/7125938483/5158/450033.ts
 #EXTINF:-1 group-title="Canais | MLS" tvg-logo="http://lgfp.one/OOK3" tvg-id="",MLS [HD]
 http://cdd11.com/live/7125938483/5158/289592.ts
 #EXTINF:-1 group-title="Canais | Paramount +" tvg-logo="http://lgfp.one/NOI7" tvg-id="",Paramount+ 01 [FHD]
@@ -14901,47 +14897,35 @@ http://cdd11.com/live/7125938483/5158/433421.ts
 http://cdd11.com/live/7125938483/5158/433422.ts
 #EXTINF:-1 group-title="Suporte Core" tvg-logo="http://lgfp.one/NWW8" tvg-id="",Core Suporte
 http://cdd11.com/live/7125938483/5158/305474.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ4" tvg-id="",17:00 - Liverpool x Porto [FHD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ4" tvg-id="",17:00 - Bayer Leverkusen x Beşiktaş [FHD]
 http://cdd11.com/live/7125938483/5158/312856.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ3" tvg-id="",17:00 - Liverpool x Porto [HD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ3" tvg-id="",17:00 - Bayer Leverkusen x Beşiktaş [HD]
 http://cdd11.com/live/7125938483/5158/312855.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ2" tvg-id="",17:00 - PSV x Atlético de Madrid [FHD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ2" tvg-id="",17:00 - Milan x Sunderland [FHD]
 http://cdd11.com/live/7125938483/5158/312854.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ1" tvg-id="",17:00 - PSV x Atlético de Madrid [HD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ1" tvg-id="",17:00 - Milan x Sunderland [HD]
 http://cdd11.com/live/7125938483/5158/312853.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ0" tvg-id="",17:00 - Arsenal x Real Madrid [FHD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ0" tvg-id="",17:00 - Brighton x Monaco [FHD]
 http://cdd11.com/live/7125938483/5158/312852.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI9" tvg-id="",17:00 - Arsenal x Real Madrid [HD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI9" tvg-id="",17:00 - Brighton x Monaco [HD]
 http://cdd11.com/live/7125938483/5158/312851.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI8" tvg-id="",17:00 - Borussia Dortmund x Inter de Milão [FHD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI8" tvg-id="",17:00 - Sint-Truiden x Ajax [FHD]
 http://cdd11.com/live/7125938483/5158/312850.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI7" tvg-id="",17:00 - Borussia Dortmund x Inter de Milão [HD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI7" tvg-id="",17:00 - Sint-Truiden x Ajax [HD]
 http://cdd11.com/live/7125938483/5158/312849.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI6" tvg-id="",17:00 - Lask Linz x Fenerbahçe [FHD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI6" tvg-id="",14:45 - Hapoel Be'er Sheva x Juventus [FHD]
 http://cdd11.com/live/7125938483/5158/312848.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI5" tvg-id="",17:00 - Lask Linz x Fenerbahçe [HD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI5" tvg-id="",14:45 - Hapoel Be'er Sheva x Juventus [HD]
 http://cdd11.com/live/7125938483/5158/312847.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI4" tvg-id="",17:00 - Lens x Bodo-Glimt [FHD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI4" tvg-id="",14:45 - Anderlecht x Hoffenheim [FHD]
 http://cdd11.com/live/7125938483/5158/312846.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI3" tvg-id="",17:00 - Lens x Bodo-Glimt [HD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI3" tvg-id="",14:45 - Anderlecht x Hoffenheim [HD]
 http://cdd11.com/live/7125938483/5158/312845.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI2" tvg-id="",17:00 - Stuttgart x Lille [FHD]
-http://cdd11.com/live/7125938483/5158/312844.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI1" tvg-id="",17:00 - Stuttgart x Lille [HD]
-http://cdd11.com/live/7125938483/5158/312843.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI0" tvg-id="",14:45 - Betis x Como [FHD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI0" tvg-id="",14:45 - Olympique de Marseille x Celta de Vigo [FHD]
 http://cdd11.com/live/7125938483/5158/312842.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH9" tvg-id="",14:45 - Betis x Como [HD]
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI2" tvg-id="",14:45 - Jagiellonia x Crystal Palace [FHD]
+http://cdd11.com/live/7125938483/5158/312844.ts
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWI1" tvg-id="",14:45 - Jagiellonia x Crystal Palace [HD]
+http://cdd11.com/live/7125938483/5158/312843.ts
+#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH9" tvg-id="",14:45 - Olympique de Marseille x Celta de Vigo [HD]
 http://cdd11.com/live/7125938483/5158/312841.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH8" tvg-id="",14:45 - Slovan Bratislava x Shakhtar Donetsk [FHD]
-http://cdd11.com/live/7125938483/5158/312840.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH7" tvg-id="",14:45 - Slovan Bratislava x Shakhtar Donetsk [HD]
-http://cdd11.com/live/7125938483/5158/312839.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH6" tvg-id="",14:00 - Palmeiras x Toluca [FHD]
-http://cdd11.com/live/7125938483/5158/312838.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH5" tvg-id="",14:00 - Palmeiras x Toluca [HD]
-http://cdd11.com/live/7125938483/5158/312837.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH4" tvg-id="",13:00 - Al-Rayyan x Al-Taawon [FHD]
-http://cdd11.com/live/7125938483/5158/312836.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWH3" tvg-id="",13:00 - Al-Rayyan x Al-Taawon [HD]
-http://cdd11.com/live/7125938483/5158/312835.ts
