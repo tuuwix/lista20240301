@@ -199,9 +199,9 @@ http://cdd11.com/live/7125938483/5158/341.ts
 http://cdd11.com/live/7125938483/5158/290.ts
 #EXTINF:-1 group-title="Canais | Filmes e Séries" tvg-logo="http://lgfp.one/WJQ" tvg-id="523349",UNIVERSAL CHANNEL [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30230.ts
-#EXTINF:-1 group-title="Canais | Filmes e Séries" tvg-logo="http://lgfp.one/AQM" tvg-id="",UNIVERSAL CHANNEL [HD]
+#EXTINF:-1 group-title="Canais | Filmes e Séries" tvg-logo="http://lgfp.one/AQM" tvg-id="523349",UNIVERSAL CHANNEL [HD]
 http://cdd11.com/live/7125938483/5158/317.ts
-#EXTINF:-1 group-title="Canais | Filmes e Séries" tvg-logo="http://lgfp.one/ARJ" tvg-id="",UNIVERSAL CHANNEL [SD]
+#EXTINF:-1 group-title="Canais | Filmes e Séries" tvg-logo="http://lgfp.one/ARJ" tvg-id="523349",UNIVERSAL CHANNEL [SD]
 http://cdd11.com/live/7125938483/5158/343.ts
 #EXTINF:-1 group-title="Canais | Filmes e Séries" tvg-logo="http://lgfp.one/OOL2" tvg-id="universal.premiere.br",Universal Premiere [HD]
 http://cdd11.com/live/7125938483/5158/302968.ts
@@ -261,9 +261,9 @@ http://cdd11.com/live/7125938483/5158/56181.ts
 http://cdd11.com/live/7125938483/5158/69081.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/RRE9" tvg-id="rede.genesis.br",Rede Genesis [HD]
 http://cdd11.com/live/7125938483/5158/360388.ts
-#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPX" tvg-id="São.Paulo/SP..Rede.Gospel.HD.br",Rede Gospel [FHD]
+#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPX" tvg-id="rede.gospel.br",Rede Gospel [FHD]
 http://cdd11.com/live/7125938483/5158/330659.ts
-#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPX" tvg-id="São.Paulo/SP..Rede.Gospel.HD.br",Rede Gospel [FHD][H265]
+#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPX" tvg-id="rede.gospel.br",Rede Gospel [FHD][H265]
 http://cdd11.com/live/7125938483/5158/330660.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VQF" tvg-id="São.Paulo/SP..Rede.Gospel.HD.br",REDE PLENITUDE TV [HD]
 http://cdd11.com/live/7125938483/5158/69082.ts
@@ -273,11 +273,11 @@ http://cdd11.com/live/7125938483/5158/358384.ts
 http://cdd11.com/live/7125938483/5158/331692.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/QCF4" tvg-id="rede.super.br",Rede Super [SD]
 http://cdd11.com/live/7125938483/5158/358076.ts
-#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPR" tvg-id="São.Paulo/SP..Rede.Vida.HD.br",REDE VIDA [FHD]
+#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPR" tvg-id="rede.vida.br",REDE VIDA [FHD]
 http://cdd11.com/live/7125938483/5158/545.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/AYC" tvg-id="rede.vida.br",REDE VIDA [HD]
 http://cdd11.com/live/7125938483/5158/547.ts
-#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/AYF" tvg-id="São.Paulo/SP..Rede.Vida.HD.br",REDE VIDA [SD]
+#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/AYF" tvg-id="rede.vida.br",REDE VIDA [SD]
 http://cdd11.com/live/7125938483/5158/551.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/QCW7" tvg-id="São.Paulo/SP..RIT.TV.br",RIT TV [FHD]
 http://cdd11.com/live/7125938483/5158/333084.ts
@@ -317,9 +317,9 @@ http://cdd11.com/live/7125938483/5158/290303.ts
 http://cdd11.com/live/7125938483/5158/69080.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VQE" tvg-id="São.Paulo/SP..TV.Pai.Eterno.br",Tv Pai Eterno [SD]
 http://cdd11.com/live/7125938483/5158/329725.ts
-#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPX" tvg-id="São.Paulo/SP..Rede.Gospel.HD.br",TV Rede Gospel [HD]
+#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPX" tvg-id="rede.gospel.br",TV Rede Gospel [HD]
 http://cdd11.com/live/7125938483/5158/53333.ts
-#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPX" tvg-id="São.Paulo/SP..Rede.Gospel.HD.br",TV Rede Gospel [SD]
+#EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPX" tvg-id="rede.gospel.br",TV Rede Gospel [SD]
 http://cdd11.com/live/7125938483/5158/329726.ts
 #EXTINF:-1 group-title="Canais | Religiosos" tvg-logo="http://lgfp.one/VPW" tvg-id="universal.br",TV Universal (IURD)
 http://cdd11.com/live/7125938483/5158/53286.ts
@@ -609,7 +609,7 @@ http://cdd11.com/live/7125938483/5158/179.ts
 http://cdd11.com/live/7125938483/5158/194.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/AKZ" tvg-id="523338",ARTE 1 [FHD]
 http://cdd11.com/live/7125938483/5158/165.ts
-#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/WHP" tvg-id="São.Paulo/SP..Arte.1.HD.br",ARTE 1 [FHD][H265]
+#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/WHP" tvg-id="arte.1.br",ARTE 1 [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30249.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALN" tvg-id="arte.1.br",ARTE 1 [HD]
 http://cdd11.com/live/7125938483/5158/180.ts
@@ -631,7 +631,7 @@ http://cdd11.com/live/7125938483/5158/183.ts
 http://cdd11.com/live/7125938483/5158/198.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/VYV" tvg-id="discovery.home.and.health.br",DISCOVERY HOME&HEALTH [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30254.ts
-#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALD" tvg-id="426179",DISCOVERY SCIENCE [FHD]
+#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALD" tvg-id="discovery.science.br",DISCOVERY SCIENCE [FHD]
 http://cdd11.com/live/7125938483/5158/169.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/WJU" tvg-id="discovery.science.br",DISCOVERY SCIENCE [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30255.ts
@@ -639,7 +639,7 @@ http://cdd11.com/live/7125938483/5158/30255.ts
 http://cdd11.com/live/7125938483/5158/184.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/AME" tvg-id="discovery.science.br",DISCOVERY SCIENCE [SD]
 http://cdd11.com/live/7125938483/5158/199.ts
-#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALE" tvg-id="426106",DISCOVERY THEATER [FHD]
+#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALE" tvg-id="discovery.theater.br",DISCOVERY THEATER [FHD]
 http://cdd11.com/live/7125938483/5158/170.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/WHR" tvg-id="discovery.theater.br",DISCOVERY THEATER [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30256.ts
@@ -647,15 +647,15 @@ http://cdd11.com/live/7125938483/5158/30256.ts
 http://cdd11.com/live/7125938483/5158/185.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/AMF" tvg-id="discovery.theater.br",DISCOVERY THEATER [SD]
 http://cdd11.com/live/7125938483/5158/200.ts
-#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALF" tvg-id="426133",DISCOVERY TURBO [FHD]
+#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALF" tvg-id="discovery.turbo.br",DISCOVERY TURBO [FHD]
 http://cdd11.com/live/7125938483/5158/171.ts
-#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/WJV" tvg-id="São.Paulo/SP..Discovery.Turbo.HD.³.br",DISCOVERY TURBO [FHD][H265]
+#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/WJV" tvg-id="discovery.turbo.br",DISCOVERY TURBO [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30257.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALS" tvg-id="discovery.turbo.br",DISCOVERY TURBO [HD]
 http://cdd11.com/live/7125938483/5158/186.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/AMG" tvg-id="discovery.turbo.br",DISCOVERY TURBO [SD]
 http://cdd11.com/live/7125938483/5158/201.ts
-#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALG" tvg-id="426164",DISCOVERY WORLD [FHD]
+#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALG" tvg-id="discovery.world.br",DISCOVERY WORLD [FHD]
 http://cdd11.com/live/7125938483/5158/172.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/VYW" tvg-id="São.Paulo/SP..Discovery.world.HD.³.br",DISCOVERY WORLD [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30258.ts
@@ -663,7 +663,7 @@ http://cdd11.com/live/7125938483/5158/30258.ts
 http://cdd11.com/live/7125938483/5158/187.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/AMH" tvg-id="discovery.world.br",DISCOVERY WORLD [SD]
 http://cdd11.com/live/7125938483/5158/202.ts
-#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALB" tvg-id="São.Paulo/SP..HGTV.HD.br",HGTV [FHD]
+#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALB" tvg-id="hgtv.br",HGTV [FHD]
 http://cdd11.com/live/7125938483/5158/167.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/WJT" tvg-id="hgtv.br",HGTV [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30253.ts
@@ -679,11 +679,11 @@ http://cdd11.com/live/7125938483/5158/30262.ts
 http://cdd11.com/live/7125938483/5158/188.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/AMI" tvg-id="417188",HISTORY CHANNEL 2 [SD]
 http://cdd11.com/live/7125938483/5158/203.ts
-#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALI" tvg-id="426085",HISTORY CHANNEL [FHD]
+#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALI" tvg-id="history.channel.br",HISTORY CHANNEL [FHD]
 http://cdd11.com/live/7125938483/5158/174.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/WJS" tvg-id="São.Paulo/SP..The.History.Channel.br",HISTORY CHANNEL [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30250.ts
-#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALV" tvg-id="426085",HISTORY CHANNEL [HD]
+#EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/ALV" tvg-id="history.channel.br",HISTORY CHANNEL [HD]
 http://cdd11.com/live/7125938483/5158/189.ts
 #EXTINF:-1 group-title="Canais | Documentários" tvg-logo="http://lgfp.one/AMJ" tvg-id="São.Paulo/SP..The.History.Channel.br",HISTORY CHANNEL [SD]
 http://cdd11.com/live/7125938483/5158/204.ts
@@ -1073,19 +1073,19 @@ http://cdd11.com/live/7125938483/5158/357755.ts
 http://cdd11.com/live/7125938483/5158/357756.ts
 #EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="" tvg-id="",E-music Rock [HD]
 http://cdd11.com/live/7125938483/5158/357757.ts
-#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/ONT" tvg-id="São.Paulo/SP..Fashion.TV.HD.br",FASHIONTV [FHD][H265]
+#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/ONT" tvg-id="fashiontv.br",FASHIONTV [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30184.ts
 #EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/ROV1" tvg-id="fashiontv.br",FASHIONTV [HD]
 http://cdd11.com/live/7125938483/5158/358382.ts
-#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/VAW" tvg-id="São.Paulo/SP..LIKE.HD.br",LIKE [HD]
+#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/VAW" tvg-id="like.br",LIKE [HD]
 http://cdd11.com/live/7125938483/5158/125218.ts
-#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/VAH" tvg-id="425979",MULTISHOW [FHD]
+#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/VAH" tvg-id="multishow.br",MULTISHOW [FHD]
 http://cdd11.com/live/7125938483/5158/3.ts
-#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/VAM" tvg-id="425979",MULTISHOW [FHD][H265]
+#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/VAM" tvg-id="multishow.br",MULTISHOW [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30173.ts
-#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFO" tvg-id="425979",MULTISHOW [HD]
+#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFO" tvg-id="multishow.br",MULTISHOW [HD]
 http://cdd11.com/live/7125938483/5158/16.ts
-#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFJ" tvg-id="426008",MULTISHOW [SD]
+#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFJ" tvg-id="multishow.br",MULTISHOW [SD]
 http://cdd11.com/live/7125938483/5158/10.ts
 #EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/VAI" tvg-id="music.box.brazil.br",MUSIC BOX BRASIL [FHD]
 http://cdd11.com/live/7125938483/5158/4.ts
@@ -1093,7 +1093,7 @@ http://cdd11.com/live/7125938483/5158/4.ts
 http://cdd11.com/live/7125938483/5158/30176.ts
 #EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFP" tvg-id="music.box.brasil.br",MUSIC BOX BRASIL [HD]
 http://cdd11.com/live/7125938483/5158/17.ts
-#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFK" tvg-id="426136",MUSIC BOX BRASIL [SD]
+#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFK" tvg-id="music.box.brasil.br",MUSIC BOX BRASIL [SD]
 http://cdd11.com/live/7125938483/5158/11.ts
 #EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/ROV4" tvg-id="",Retro Music [SD]
 http://cdd11.com/live/7125938483/5158/358385.ts
@@ -1121,13 +1121,13 @@ http://cdd11.com/live/7125938483/5158/90690.ts
 http://cdd11.com/live/7125938483/5158/90689.ts
 #EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="" tvg-id="",Trace urban [HD]
 http://cdd11.com/live/7125938483/5158/375002.ts
-#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AJW" tvg-id="São.Paulo/SP..Woohoo.HD.br",WOOHOO [FHD]
+#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AJW" tvg-id="woohoo.br",WOOHOO [FHD]
 http://cdd11.com/live/7125938483/5158/133.ts
 #EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/VAN" tvg-id="woohoo.br",WOOHOO [FHD][H265]
 http://cdd11.com/live/7125938483/5158/30174.ts
 #EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFN" tvg-id="woohoo.br",WOOHOO [HD]
 http://cdd11.com/live/7125938483/5158/14.ts
-#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFG" tvg-id="São.Paulo/SP..Woohoo.HD.br",WOOHOO [SD]
+#EXTINF:-1 group-title="Canais | Art & Music" tvg-logo="http://lgfp.one/AFG" tvg-id="woohoo.br",WOOHOO [SD]
 http://cdd11.com/live/7125938483/5158/7.ts
 #EXTINF:-1 group-title="Canais | Infantis" tvg-logo="http://lgfp.one/ROU5" tvg-id="box.kids.br",Box Kids TV [FHD]
 http://cdd11.com/live/7125938483/5158/358317.ts
@@ -14897,11 +14897,3 @@ http://cdd11.com/live/7125938483/5158/433421.ts
 http://cdd11.com/live/7125938483/5158/433422.ts
 #EXTINF:-1 group-title="Suporte Core" tvg-logo="http://lgfp.one/NWW8" tvg-id="",Core Suporte
 http://cdd11.com/live/7125938483/5158/305474.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ4" tvg-id="",17:00 - Manchester City x Bradford City [FHD]
-http://cdd11.com/live/7125938483/5158/312856.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ3" tvg-id="",17:00 - Manchester City x Bradford City [HD]
-http://cdd11.com/live/7125938483/5158/312855.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ2" tvg-id="",17:00 - Zaragoza x Barcelona [FHD]
-http://cdd11.com/live/7125938483/5158/312854.ts
-#EXTINF:-1 group-title="Canais | Jogos do Dia" tvg-logo="http://lgfp.one/OWJ1" tvg-id="",17:00 - Zaragoza x Barcelona [HD]
-http://cdd11.com/live/7125938483/5158/312853.ts
